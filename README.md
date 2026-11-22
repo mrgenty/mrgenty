@@ -8,8 +8,6 @@ I build software, automate things, experiment with hardware
 and occasionally spend way too much time understanding how something works.
 
 [![Website](https://img.shields.io/badge/genty.me-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)](https://genty.me)
-[![GitHub](https://img.shields.io/badge/GitHub-mrgenty-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/mrgenty)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mrgenty-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/mrgenty)
 
 </div>
 
