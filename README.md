@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Michele%20Gentilini&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=mrgenty&descSize=18&descAlignY=58" alt="Michele Gentilini" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=mrgenty&fontColor=ffffff&fontSize=56&fontAlignY=42" alt="mrgenty" />
 
 <a href="https://genty.me">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Developer+%C2%B7+Maker+%C2%B7+Open+Source+Lover;Automating+things+that+should+be+done+by+hand;Figuring+out+how+stuff+actually+works;Windows+internals+%C2%B7+Reverse+Engineering+%C2%B7+Security" alt="Typing SVG" />
@@ -24,7 +24,7 @@ I turn ideas into things that actually work. My projects live somewhere between 
 I like building tools for *annoyingly specific problems*, the kind where the sensible answer would be "just do it manually". And I'd rather understand **how something really works** than treat it as a black box.
 
 ```ts
-const michele = {
+const mrgenty = {
   from: "Italy 🇮🇹",
   role: ["Developer", "Maker", "Security researcher"],
   loves: ["tools nobody asked for", "taking things apart", "open source"],
