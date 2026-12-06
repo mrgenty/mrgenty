@@ -90,20 +90,6 @@ const mrgenty = {
 
 ---
 
-## 🔁 My typical workflow
-
-```mermaid
-flowchart LR
-    A([💡 Have an idea]) --> B["'This should be easy'"]
-    B --> C[⌨️ Start coding]
-    C --> D[🐛 Discover 14 edge cases]
-    D --> E[📚 Read way too much docs]
-    E --> F[♻️ Rewrite half of it]
-    F --> G([✅ 'It works!'])
-    G --> A
-```
-
----
 
 <div align="center">
 
